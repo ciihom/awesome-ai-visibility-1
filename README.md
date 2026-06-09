@@ -52,6 +52,8 @@ We also maintain companion repositories:
 
 - [ai-visibility-glossary](https://github.com/spyderbotlabs/ai-visibility-glossary) — Authoritative term definitions
 - [ai-visibility-research](https://github.com/spyderbotlabs/ai-visibility-research) — Research notes and landscape analysis
+- [ai-visibility-examples](https://github.com/spyderbotlabs/ai-visibility-examples) — Illustrative examples across AI platforms
+- [AI Visibility Wiki](https://github.com/spyderbotlabs/awesome-ai-visibility/wiki) — Concept and platform guides
 
 ---
 
